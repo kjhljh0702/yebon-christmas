@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#03080c">
+  <meta name="description" content="Merry Christmas! 행복한 크리스마스 보내세요! - 예본 음악학원 -">
+  <title>Merry Christmas! · 예본 음악학원</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Merry Christmas! · 예본 음악학원">
+  <meta property="og:description" content="행복한 크리스마스 보내세요! - 예본 음악학원 -">
+  <meta property="og:url" content="https://kjhljh0702.github.io/yebon-christmas/">
+  <meta property="og:image" content="https://kjhljh0702.github.io/yebon-christmas/art/cover.jpg">
+  <meta property="og:image:width" content="1240">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="솔가지와 금빛 별 사이에 초록과 빨강 문자로 쓴 Merry Christmas!">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="star.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="art/lettering.js"></script>
+  <script defer src="art/closing.js"></script>
+  <script defer src="scenes.js"></script>
+  <script defer src="renderer.js"></script>
+  <script defer src="music.js"></script>
+  <script defer src="player.js"></script>
+</head>
+<body>
+  <main id="card">
+    <canvas id="sky" role="img" aria-label="Merry Christmas! 초록과 빨강 문자로 쓴 성탄 인사"></canvas>
+    <noscript>Merry Christmas! 애니메이션을 보려면 JavaScript를 켜 주세요.</noscript>
+    <div id="controls" role="group" aria-label="크리스마스 카드 재생">
+      <button id="sound" type="button" aria-label="음악 켜기" title="음악 켜기 (M)" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 9h4l5-4v14l-5-4H3Z"/>
+          <path class="off" d="m16 10 5 5m0-5-5 5"/>
+          <path class="on" d="M15.7 8.6a5 5 0 0 1 0 6.8M18.5 5.6a9 9 0 0 1 0 12.8"/>
+        </svg>
+      </button>
+      <div class="transport">
+        <button id="toggle" type="button" aria-label="일시 정지" title="일시 정지 (Space)">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="pause" d="M8.5 6v12M15.5 6v12" stroke-width="3.3"/>
+            <path class="play" d="M7 5.3 18 12 7 18.7Z" fill="currentColor"/>
+          </svg>
+        </button>
+        <div id="chapters" role="group" aria-label="장면 선택">
+          <button aria-label="성탄 인사" title="Merry Christmas! (1)" aria-current="true"><span></span></button>
+          <button aria-label="크리스마스트리" title="크리스마스트리 (2)"><span></span></button>
+          <button aria-label="예본 음악학원 인사" title="예본 음악학원 인사 (3)"><span></span></button>
+        </div>
+      </div>
+      <button id="full" type="button" aria-label="전체 화면" title="전체 화면 (F)" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="off" d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/>
+          <path class="on" d="M9 4v5H4m11-5v5h5m0 6h-5v5m-6 0v-5H4"/>
+        </svg>
+      </button>
+    </div>
+  </main>
+</body>
+</html>
